@@ -1,0 +1,47 @@
+# Build directories
+build/
+out/
+bin/
+lib/
+external/
+
+# Visual Studio
+.vs/
+*.vcxproj.user
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+CMakeUserPresets.json
+compile_commands.json
+
+# MSVC outputs
+*.obj
+*.ilk
+*.exp
+*.lib
+*.pdb
+*.idb
+*.dll
+*.exe
+!resources/*.exe
+
+# Logs / temp
+*.log
+*.tmp
+*~
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store

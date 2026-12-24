@@ -1,0 +1,49 @@
+// Resource script cho MoKhoaTep
+#include <windows.h>
+
+// ----- Manifest -----
+// ID 1 + RT_MANIFEST = manifest cua executable
+1 24 "app.manifest"
+
+// ----- Icon -----
+// Phai dat ID dau tien (theo so nguyen tang dan) cho icon Windows hien thi
+// trong Explorer/Taskbar. Dat 101 (lon hon 1 cua manifest nhung khong trung).
+// (Windows lay icon co ID nho nhat theo thu tu binary trong resource section).
+101 ICON "icon.ico"
+
+// ----- Version info -----
+VS_VERSION_INFO VERSIONINFO
+    FILEVERSION     0,1,0,0
+    PRODUCTVERSION  0,1,0,0
+    FILEFLAGSMASK   VS_FFI_FILEFLAGSMASK
+#ifdef _DEBUG
+    FILEFLAGS       VS_FF_DEBUG
+#else
+    FILEFLAGS       0
+#endif
+    FILEOS          VOS_NT_WINDOWS32
+    FILETYPE        VFT_APP
+    FILESUBTYPE     VFT2_UNKNOWN
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040a04b0"
+        BEGIN
+            VALUE "CompanyName",      "Nguyen Ngoc Thanh"
+            VALUE "FileDescription",  "MoKhoaTep - Mo khoa tep dang bi khoa tren Windows"
+            VALUE "FileVersion",      "0.1.0.0"
+            VALUE "InternalName",     "MoKhoaTep"
+            VALUE "OriginalFilename", "MoKhoaTep.exe"
+            VALUE "ProductName",      "MoKhoaTep"
+            VALUE "ProductVersion",   "0.1.0.0"
+            VALUE "LegalCopyright",   "Copyright (C) 2025 Nguyen Ngoc Thanh"
+            VALUE "Comments",         "Tac gia: Nguyen Ngoc Thanh - 0944 000 980"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        // 0x040A = Spanish? No: 0x042A = Vietnamese. 0x0409 = English (US).
+        // De an toan dung English-US neutral.
+        VALUE "Translation", 0x040A, 0x04B0
+    END
+END
